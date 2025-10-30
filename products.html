@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Victory Gaming and Entertainment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="header-left">
+          <span class="language">English</span>
+          <span class="currency">USD $</span>
+        </div>
+        <div class="header-right">
+          <span class="contact">Call: +501 613-0356</span>
+          <span class="address"> | 1500 Coney Drive, Belize City, Belize</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-content">
+        <div class="logo">
+          <span class="logo-text">VICTORY<span class="logo-accent">GAMING & ENTERTAINMENT</span></span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link active">Products</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="#" class="nav-link">Contact Us</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="search-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+          </button>
+          <button class="account-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+          <button class="cart-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 8L6 5H3m4 8v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6"></path>
+            </svg>
+            <span class="cart-total">$0.00</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Products</h1>
+        <nav class="breadcrumb">
+          <a href="index.html" class="breadcrumb-link">Home</a>
+          <span class="breadcrumb-separator">/</span>
+          <span class="breadcrumb-current">Products</span>
+        </nav>
+      </div>
+
+      <div class="content-wrapper">
+        <aside class="sidebar">
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">Shop By Categories</h3>
+            <ul class="category-list">
+              <li><a href="#" class="category-link active" data-category="all">All Products</a></li>
+              <li><a href="#" class="category-link" data-category="Controller">Controller</a></li>
+              <li><a href="#" class="category-link" data-category="Gaming Headset">Gaming Headset</a></li>
+              <li><a href="#" class="category-link" data-category="Keyboard">Keyboard</a></li>
+              <li><a href="#" class="category-link" data-category="Mouse">Mouse</a></li>
+              <li><a href="#" class="category-link" data-category="Nintendo">Nintendo</a></li>
+              <li><a href="#" class="category-link" data-category="Playstation">Playstation</a></li>
+              <li><a href="#" class="category-link" data-category="Xbox">Xbox</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-section">
+            <h3 class="sidebar-title">Filter By</h3>
+            
+            <div class="filter-group">
+              <h4 class="filter-title">Availability</h4>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+                In stock (17)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Out of stock (1)
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-title">Price</h4>
+              <div class="price-range">
+                <span class="price-min">$</span>
+                <input type="text" class="price-input" placeholder="From">
+                <span class="price-separator">—</span>
+                <span class="price-max">$</span>
+                <input type="text" class="price-input" placeholder="To">
+                <button class="price-filter-btn">Filter</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-title">Product type</h4>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Action & video games (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Fighting games (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Platform games (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Rhythm games (1)
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-title">Brand</h4>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Epic Games (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Gamesoft (7)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Square Enix (4)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Wikimedia (6)
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-title">Color</h4>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Black (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+                Blue (4)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Brown (4)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Gray (2)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Green (4)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Pink (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Red (2)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                White (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Yellow (2)
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4 class="filter-title">Size</h4>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                S (1)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                M (6)
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                L (6)
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <div class="main-content">
+          <div class="products-header">
+            <div class="products-info">
+              <span class="products-count">18 products</span>
+            </div>
+            <div class="products-controls">
+              <select class="sort-select">
+                <option>Best selling</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest</option>
+              </select>
+              <div class="view-controls">
+                <button class="view-btn active" data-view="grid">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg>
+                </button>
+                <button class="view-btn" data-view="list">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="products-grid" id="productsGrid">
+            <!-- Row 1 -->
+            <div class="product-card" data-category="Controller" data-brand="Xbox" data-price="150">
+              <div class="product-image" data-product-id="1">
+                <img src="images/xbox-elite-series-2-controller.jpeg" alt="Xbox Elite Series 2 Controller" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★☆</div></div>
+                <h3 class="product-title">Xbox Series Controller</h3>
+                <div class="product-price">
+                  <span class="current-price">$150.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="Apple" data-price="750">
+              <div class="product-image" data-product-id="2">
+                <img src="images/apple.jpeg" alt="Apple iMac 21.5-inch" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★☆</div></div>
+                <h3 class="product-title">Apple iMac 21.5-inch</h3>
+                <div class="product-price">
+                  <span class="current-price">$750.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="Cooler Master" data-price="950">
+              <div class="product-image" data-product-id="3">
+                <img src="images/gaming1.jpeg" alt="Red Dead Gaming PC" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★★</div></div>
+                <h3 class="product-title">Red Dead Gaming PC</h3>
+                <div class="product-price">
+                  <span class="current-price">$950.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="ASUS" data-price="650">
+              <div class="product-image" data-product-id="4">
+                <img src="images/gaming2.jpeg" alt="ASUS Business PC Set" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★☆</div></div>
+                <h3 class="product-title">ASUS Business PC Set</h3>
+                <div class="product-price">
+                  <span class="current-price">$650.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="Dell" data-price="1100">
+              <div class="product-image" data-product-id="5">
+                <img src="images/pc1.jpeg" alt="DOOM Slasher PC Bundle" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★★</div></div>
+                <h3 class="product-title">DOOM Slasher PC Bundle</h3>
+                <div class="product-price">
+                  <span class="current-price">$1,100.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="ASUS" data-price="1050">
+              <div class="product-image" data-product-id="6">
+                <img src="images/pc2.jpeg" alt="Need for Speed PC Bundle" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★★</div></div>
+                <h3 class="product-title">Need for Speed PC Bundle</h3>
+                <div class="product-price">
+                  <span class="current-price">$1,050.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="PC" data-brand="Dell" data-price="550">
+              <div class="product-image" data-product-id="7">
+                <img src="images/delli5.jpeg" alt="Dell Optiplex i5 Set" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★☆</div></div>
+                <h3 class="product-title">Dell Optiplex i5 Set</h3>
+                <div class="product-price">
+                  <span class="current-price">$550.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-category="Storage" data-brand="WD" data-price="180">
+              <div class="product-image" data-product-id="8">
+                <img src="images/portable.jpeg" alt="WD 2TB Portable HD" onerror="this.onerror=null;this.src='https://dummyimage.com/400x400/1a1a2e/ffd700.png&text=Image+Not+Found';">
+              </div>
+              <div class="product-info">
+                <div class="product-rating"><div class="stars">★★★★★</div></div>
+                <h3 class="product-title">WD 2TB Portable HD</h3>
+                <div class="product-price">
+                  <span class="current-price">$180.00</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <span class="logo-text">VICTORY<span class="logo-accent">GAMING</span></span>
+          <p>Your one-stop shop for the latest and greatest in gaming hardware and accessories. Gear up for victory.</p>
+        </div>
+        <div class="footer-column">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3 class="footer-title">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="#">Playstation</a></li>
+            <li><a href="#">Xbox</a></li>
+            <li><a href="#">Nintendo</a></li>
+            <li><a href="#">PC Gaming</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Victory Gaming & Entertainment. All Rights Reserved.</p>
+        <div class="social-links">
+          <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-content">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header">
+        <h2 id="modal-title" class="section-title"><span>//</span> PRODUCT BRIEFING</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image-container">
+          <img id="modal-image" src="" alt="Product Image">
+        </div>
+        <div class="modal-info-container">
+          <!-- Specs and price will be injected here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Victory Gaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="header-left">
+          <span class="language">English</span>
+          <span class="currency">USD $</span>
+        </div>
+        <div class="header-right">
+          <span class="contact">Call: +501 613-0356</span>
+          <span class="address"> | 1500 Coney Drive, Belize City, Belize</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-content">
+        <div class="logo">
+          <span class="logo-text">VICTORY<span class="logo-accent">GAMING & ENTERTAINMENT</span></span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="#" class="nav-link">Contact Us</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="cart-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 8L6 5H3m4 8v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-6"></path></svg>
+            <span class="cart-total">$0.00</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="container">
+      <div class="page-header">
+        <h1 class="page-title">Your Shopping Cart</h1>
+      </div>
+      <div id="cart-container">
+        <!-- Cart items will be injected here by JavaScript -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <span class="logo-text">VICTORY<span class="logo-accent">GAMING</span></span>
+          <p>Your one-stop shop for the latest and greatest in gaming hardware and accessories. Gear up for victory.</p>
+        </div>
+        <div class="footer-column">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Victory Gaming & Entertainment. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-content">
+      <button class="modal-close-btn">&times;</button>
+      <div class="modal-header">
+        <h2 class="section-title"><span>//</span> CHOOSE PAYMENT METHOD</h2>
+      </div>
+      <div class="modal-body checkout-options">
+        <p>To complete your purchase, please select your bank to proceed with an online transfer. Use your order number as the payment reference.</p>
+        <div class="bank-options">
+          <a href="https://www.belizebank.com/easy-banking/online-banking/" target="_blank" class="bank-option">
+            <img src="images/belize-bank-logo.png" alt="Belize Bank Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="bank-name-fallback">Belize Bank</span>
+          </a>
+          <a href="https://www.atlabank.com/personalatlanticonline.php" target="_blank" class="bank-option">
+            <img src="images/atlantic-bank-logo.png" alt="Atlantic Bank Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="bank-name-fallback">Atlantic Bank</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
